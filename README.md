@@ -4,7 +4,10 @@
   <p><a href="https://greasyfork.org/zh-CN/scripts/603529"><strong>安装用户脚本</strong></a> &nbsp;·&nbsp; <a href="https://github.com/u2tt/deepseek-width/issues">反馈问题</a></p>
   <p>
     <a href="https://github.com/u2tt/deepseek-width/blob/main/content-width.user.js"><img src="https://img.shields.io/badge/Userscript-3.0.0-4c8bf5?style=flat-square" alt="用户脚本版本 3.0.0"></a>
-    <a href="https://github.com/u2tt/deepseek-width/blob/main/content-width.user.js"><img src="https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square" alt="MIT 许可"></a>
+    <a href="https://github.com/u2tt/deepseek-width/blob/main/LICENSE"><img src="https://img.shields.io/github/license/u2tt/deepseek-width?style=flat-square" alt="MIT 许可"></a>
+    <a href="https://github.com/u2tt/deepseek-width/stargazers"><img src="https://img.shields.io/github/stars/u2tt/deepseek-width?style=flat-square" alt="GitHub Stars"></a>
+    <a href="https://github.com/u2tt/deepseek-width/blob/main/content-width.user.js"><img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square" alt="JavaScript"></a>
+    <a href="https://greasyfork.org/zh-CN/scripts/603529"><img src="https://img.shields.io/badge/Sites-DeepSeek%20%2B%20Gemini-4c8bf5?style=flat-square" alt="支持 DeepSeek 和 Gemini"></a>
   </p>
 </div>
 
